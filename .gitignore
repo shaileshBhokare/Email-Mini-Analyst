@@ -6,3 +6,6 @@
 *.iml
 out
 gen
+*.csv
+*.pkl
+email_db
